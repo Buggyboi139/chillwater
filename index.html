@@ -1,43 +1,281 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chillwater Lake Fishing</title>
-<meta name="description" content="A realistic, offline lake fishing game for iPhone and Android: a boat, real tackle and sixteen freshwater species on quiet mountain water.">
-<meta property="og:title" content="Chillwater Lake Fishing">
-<meta property="og:description" content="Real water. Real tackle. A quiet mountain lake to fish, offline.">
-<meta property="og:image" content="https://chillwaterfishing.com/hero.webp">
-<link rel="icon" href="icon.png">
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Chillwater Lake Fishing: real water, real tackle</title>
+  <meta name="description" content="A realistic lake fishing game for iPhone, iPad and Android: seven boats, sonar, real tackle and sixteen freshwater species. Plays offline, with no ads.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Chillwater Lake Fishing">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Chillwater Lake Fishing: real water, real tackle">
+  <meta property="og:description" content="A realistic lake fishing game for iPhone, iPad and Android: seven boats, sonar, real tackle and sixteen freshwater species. Plays offline, with no ads.">
+  <meta property="og:url" content="https://chillwaterfishing.com/">
+  <meta property="og:image" content="https://chillwaterfishing.com/og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A lit boat on a still mountain lake at night under the northern lights">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Chillwater Lake Fishing: real water, real tackle">
+  <meta name="twitter:description" content="A realistic lake fishing game for iPhone, iPad and Android: seven boats, sonar, real tackle and sixteen freshwater species. Plays offline, with no ads.">
+  <meta name="twitter:image" content="https://chillwaterfishing.com/og.jpg">
+  <meta name="twitter:image:alt" content="A lit boat on a still mountain lake at night under the northern lights">
+  <meta name="theme-color" content="#0d1a22">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="/favicon.png" sizes="64x64" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/zillaslab-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/site.js" defer></script>
+  <link rel="canonical" href="https://chillwaterfishing.com/">
+  <link rel="preload" as="image" href="/img/hero-1600.webp" imagesrcset="/img/hero-960.webp 960w, /img/hero-1600.webp 1600w" imagesizes="100vw" fetchpriority="high">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://chillwaterfishing.com/#org",
+   "name": "Chillwater Lake Fishing",
+   "url": "https://chillwaterfishing.com/",
+   "logo": "https://chillwaterfishing.com/icon-512.png",
+   "email": "support@chillwaterfishing.com"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://chillwaterfishing.com/#site",
+   "url": "https://chillwaterfishing.com/",
+   "name": "Chillwater Lake Fishing",
+   "inLanguage": "en",
+   "publisher": {
+    "@id": "https://chillwaterfishing.com/#org"
+   }
+  },
+  {
+   "@type": [
+    "MobileApplication",
+    "VideoGame"
+   ],
+   "@id": "https://chillwaterfishing.com/#app",
+   "name": "Chillwater Lake Fishing",
+   "description": "A realistic lake fishing game, played upright or sideways: seven boats, sonar, real tackle and sixteen freshwater species. Plays offline, with no ads.",
+   "url": "https://chillwaterfishing.com/",
+   "image": "https://chillwaterfishing.com/og.jpg",
+   "screenshot": [
+    "https://chillwaterfishing.com/img/up-golden-hour-960.webp",
+    "https://chillwaterfishing.com/img/up-record-960.webp",
+    "https://chillwaterfishing.com/img/mountain-water-2560.webp",
+    "https://chillwaterfishing.com/img/night-2560.webp",
+    "https://chillwaterfishing.com/img/cabin-2560.webp"
+   ],
+   "applicationCategory": "GameApplication",
+   "applicationSubCategory": "Simulation",
+   "genre": [
+    "Simulation",
+    "Sports",
+    "Fishing"
+   ],
+   "operatingSystem": "iOS 15.0 or later, iPadOS 15.0 or later, Android 7.0 or later",
+   "softwareVersion": "1.0.1",
+   "gamePlatform": [
+    "iOS",
+    "iPadOS",
+    "Android"
+   ],
+   "playMode": "SinglePlayer",
+   "inLanguage": [
+    "en",
+    "es",
+    "fr",
+    "ar",
+    "hi",
+    "zh-Hans"
+   ],
+   "isAccessibleForFree": true,
+   "author": {
+    "@id": "https://chillwaterfishing.com/#org"
+   },
+   "publisher": {
+    "@id": "https://chillwaterfishing.com/#org"
+   }
+  }
+ ]
+}
+</script>
 </head>
-<body class="home-page">
-<header>
-  <img src="icon.png" alt="">
-  <a class="home" href="./">Chillwater Lake Fishing</a>
-  <nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
-</header>
-<section class="hero">
-  <img src="hero.webp" alt="A boat on a still mountain lake under the northern lights">
-  <div class="hero-text">
-    <h1>Real water. Real tackle. No nonsense.</h1>
-    <p>Launch your boat onto quiet mountain water and fish it your way.</p>
+<body class="page-index">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="bar-in">
+  <a class="brand" href="/"><img src="/icon.png" alt="" width="36" height="36"><span>Chillwater Lake Fishing</span></a>
+  <nav aria-label="Site"><a class="wide-only" href="/whats-new.html">What's new</a><a href="/gallery.html">Gallery</a><a href="/help.html">Help</a><a href="/support.html">Support</a></nav>
+  
+</div></header>
+<main id="main" tabindex="-1">
+<section class="hero" aria-labelledby="top">
+  <div class="hero-pic">
+    <img src="/img/hero-1600.webp" srcset="/img/hero-960.webp 960w, /img/hero-1600.webp 1600w" sizes="100vw" width="1600" height="900" alt="A lit boat on a still mountain lake at night under the northern lights" fetchpriority="high" decoding="async">
+  </div>
+  <div class="hero-text wrap">
+    <a class="pill" href="/whats-new.html"><b>Version 1.0.1</b> See what's new</a>
+    <h1 id="top">Chillwater Lake Fishing</h1>
+    <p class="tag">Real water. Real tackle. No nonsense.</p>
+    <p class="body">Launch your boat onto quiet mountain water and fish it your way, upright or sideways. Read the bottom on sonar, match real lures and rigs to sixteen freshwater species, fight each fish on its own terms, and mount your trophies on the cabin wall.</p>
+    <p class="platforms hero">For iPhone, iPad and Android</p>
+    <ul class="facts" aria-label="The game in numbers">
+      <li><b>16</b><span>freshwater species</span></li>
+      <li><b>16</b><span>legendary fish</span></li>
+      <li><b>7</b><span>boats to run</span></li>
+      <li><b>4</b><span>sonars</span></li>
+    </ul>
   </div>
 </section>
-<main>
-  <p class="lead">Read the bottom on sonar, match real lures and rigs to sixteen freshwater species, and mount your trophies on the cabin wall.</p>
-  <div class="features">
-    <div class="feature"><h3>Sixteen species</h3><p>Bluegill to sturgeon, each with its own water, depth, bait and fight.</p></div>
-    <div class="feature"><h3>Real tackle</h3><p>Rods, reels, line, lures and live bait that behave the way they do on the water.</p></div>
-    <div class="feature"><h3>Your boat</h3><p>Motor out, find the drop-offs on sonar, and work them from the deck.</p></div>
-    <div class="feature"><h3>Your cabin</h3><p>Sell your catch at the dock, take orders, and hang the best ones on the wall.</p></div>
+
+<section class="band" aria-labelledby="upright">
+  <div class="wrap">
+    <div class="intro">
+      <p class="kicker">One hand or two</p>
+      <h2 id="upright">Play it upright, or turn it sideways</h2>
+      <p class="lede">The game starts upright on a phone, and you can switch to sideways at any time in Settings. On a tablet it turns with you, all four ways. Six graphics levels, from Low to Max, change what's drawn as well as how sharp it is, and Auto picks the one that keeps your device smooth.</p>
+    </div>
+    <div class="tall-row"><a class="frame up" href="/img/up-golden-hour-960.webp" data-view data-cap="The Deep Hole at a quarter past six in the evening, a worm out from the clinker rowboat and a channel catfish school on the fish finder"><img src="/img/up-golden-hour-480.webp" srcset="/img/up-golden-hour-480.webp 480w, /img/up-golden-hour-960.webp 960w" sizes="(max-width: 767px) calc(50vw - 28px), (max-width: 1151px) calc(25vw - 18px), (max-width: 1399px) 268px, 300px" width="960" height="2086" alt="The Deep Hole at a quarter past six in the evening, a worm out from the clinker rowboat and a channel catfish school on the fish finder" loading="lazy" decoding="async"></a><a class="frame up" href="/img/up-midwater-960.webp" data-view data-cap="At Rocky Point the mid-water rig hangs a live minnow 8.4 feet down, in the middle of the water, over a northern pike school"><img src="/img/up-midwater-480.webp" srcset="/img/up-midwater-480.webp 480w, /img/up-midwater-960.webp 960w" sizes="(max-width: 767px) calc(50vw - 28px), (max-width: 1151px) calc(25vw - 18px), (max-width: 1399px) 268px, 300px" width="960" height="2086" alt="At Rocky Point the mid-water rig hangs a live minnow 8.4 feet down, in the middle of the water, over a northern pike school" loading="lazy" decoding="async"></a><a class="frame up" href="/img/up-record-960.webp" data-view data-cap="A New Personal Record banner over the catch card: a 7.39-pound largemouth bass, 5.40 pounds over the old best"><img src="/img/up-record-480.webp" srcset="/img/up-record-480.webp 480w, /img/up-record-960.webp 960w" sizes="(max-width: 767px) calc(50vw - 28px), (max-width: 1151px) calc(25vw - 18px), (max-width: 1399px) 268px, 300px" width="960" height="2086" alt="A New Personal Record banner over the catch card: a 7.39-pound largemouth bass, 5.40 pounds over the old best" loading="lazy" decoding="async"></a><a class="frame up" href="/img/up-week-960.webp" data-view data-cap="Fish of the Week on the Boards: this week&#x27;s sturgeon pays up to 1,700 coins, with the top three for each rod and the size bonuses"><img src="/img/up-week-480.webp" srcset="/img/up-week-480.webp 480w, /img/up-week-960.webp 960w" sizes="(max-width: 767px) calc(50vw - 28px), (max-width: 1151px) calc(25vw - 18px), (max-width: 1399px) 268px, 300px" width="960" height="2086" alt="Fish of the Week on the Boards: this week&#x27;s sturgeon pays up to 1,700 coins, with the top three for each rod and the size bonuses" loading="lazy" decoding="async"></a></div>
   </div>
-  <p>Chillwater Lake Fishing is a single-player game for iPhone and Android, with optional leaderboards. It plays offline, has no ads and no energy timers, and saves your progress on your phone.</p>
-  <div class="card">
-    <p><strong>Need help?</strong> See <a href="support.html">Support</a>.<br>
-    <strong>Your privacy:</strong> no account, no ads, no tracking. The game sends only your purchase history and anonymous gameplay events, and your catches if you join the leaderboards. See the <a href="privacy.html">privacy policy</a>.</p>
+</section>
+
+<section class="band tint" aria-labelledby="day">
+  <div class="wrap">
+    <div class="intro">
+      <p class="kicker">How it plays</p>
+      <h2 id="day">A day on the lake</h2>
+      <p class="lede">A day at Chillwater lasts 24 minutes. Dawn and dusk are busy, some fish feed after dark, and the weather changes what bites.</p>
+    </div>
+    <ol class="steps">
+      <li class="step">
+        <div class="txt"><h3>Run the boat</h3><p>Start in a jon boat and work up to a clinker rowboat, skiffs, a pilothouse boat and two bass boats. Push and hold to open the throttle, slide to steer, and anchor or drift where the fish are. Home Bay's dock is a no-wake zone, so you come in slow.</p></div>
+        <div class="pics"><a class="frame" href="/img/boats-2560.webp" data-view data-cap="The Tournament Bass Boat at 32 miles an hour across open water"><img src="/img/boats-960.webp" srcset="/img/boats-960.webp 960w, /img/boats-1600.webp 1600w" sizes="(max-width: 767px) calc(100vw - 42px), (max-width: 1151px) calc(58.33vw - 44px), (max-width: 1399px) 628px, 703px" width="1600" height="736" alt="The Tournament Bass Boat at 32 miles an hour across open water" loading="lazy" decoding="async"></a></div>
+      </li>
+      <li class="step">
+        <div class="txt"><h3>Read the water</h3><p>Fish hold in pools by cover and along the drop-offs, and the pools move through the day. Four sonars, from a depth sounder to live sonar that names each school, show you where they are, with the water's temperature and, in summer, the thermocline.</p></div>
+        <div class="pics two"><a class="frame" href="/img/sonar-2560.webp" data-view data-cap="Home Bay at 10 in the morning, the fish finder showing Arctic grayling near the surface"><img src="/img/sonar-960.webp" srcset="/img/sonar-960.webp 960w, /img/sonar-1600.webp 1600w" sizes="(max-width: 767px) calc(100vw - 42px), (max-width: 1151px) calc(20.83vw - 23px), (max-width: 1399px) 217px, 244px" width="1600" height="736" alt="Home Bay at 10 in the morning, the fish finder showing Arctic grayling near the surface" loading="lazy" decoding="async"></a><a class="frame" href="/img/map-2560.webp" data-view data-cap="The lake map: its named waters, Pine Island, and the schools that live sonar has marked"><img src="/img/map-960.webp" srcset="/img/map-960.webp 960w, /img/map-1600.webp 1600w" sizes="(max-width: 767px) calc(100vw - 42px), (max-width: 1151px) calc(20.83vw - 23px), (max-width: 1399px) 217px, 244px" width="1600" height="736" alt="The lake map: its named waters, Pine Island, and the schools that live sonar has marked" loading="lazy" decoding="async"></a></div>
+      </li>
+      <li class="step">
+        <div class="txt"><h3>Tie on the right thing</h3><p>Six rods, four reels, five lines and two leaders. Bait goes on a float, mid-water slip float, bottom or drop-shot rig, and a trolling rig tows a lure. Eight baits and ten lures in three sizes, each lure fished with its own retrieve. The tackle box marks what's in this area, what's schooled right here and the best match. A sinking lure counts down to its depth, and you feel it land and reach the zone.</p></div>
+        <div class="pics"><a class="frame" href="/img/lures-2560.webp" data-view data-cap="The tackle box open to its lures, each with its depth, its retrieve and the fish it takes"><img src="/img/lures-960.webp" srcset="/img/lures-960.webp 960w, /img/lures-1600.webp 1600w" sizes="(max-width: 767px) calc(100vw - 42px), (max-width: 1151px) calc(58.33vw - 44px), (max-width: 1399px) 628px, 703px" width="1600" height="736" alt="The tackle box open to its lures, each with its depth, its retrieve and the fish it takes" loading="lazy" decoding="async"></a></div>
+      </li>
+      <li class="step">
+        <div class="txt"><h3>Fight it</h3><p>Fish run, dive, thrash, leap, head for cover, hang as dead weight and shake their heads at the boat. Each move has its answer: lean against a run before the countdown ends, pump up a diver, and set the drag. A fish played wrong is a fish lost, and a new personal record gets a celebration.</p></div>
+        <div class="pics"><a class="frame" href="/img/leap-2560.webp" data-view data-cap="A hooked fish jumps; the tip says let go, and the gauge shows the line&#x27;s tension"><img src="/img/leap-960.webp" srcset="/img/leap-960.webp 960w, /img/leap-1600.webp 1600w" sizes="(max-width: 767px) calc(100vw - 42px), (max-width: 1151px) calc(41.67vw - 32px), (max-width: 1399px) 448px, 502px" width="1600" height="736" alt="A hooked fish jumps; the tip says let go, and the gauge shows the line&#x27;s tension" loading="lazy" decoding="async"></a></div>
+      </li>
+      <li class="step">
+        <div class="txt"><h3>Fish it your way</h3><p>Cast from the dock or the shore, wade out to your waist, fish from the boat, false-cast a fly rod, troll a lure behind the boat, or set a second rod in the holder with a bell.</p></div>
+        <div class="pics two"><a class="frame" href="/img/fly-2560.webp" data-view data-cap="Waded out beside the dock at dawn, loading the fly rod with false casts"><img src="/img/fly-960.webp" srcset="/img/fly-960.webp 960w, /img/fly-1600.webp 1600w" sizes="(max-width: 767px) calc(100vw - 42px), (max-width: 1151px) calc(29.17vw - 29px), (max-width: 1399px) 307px, 345px" width="1600" height="736" alt="Waded out beside the dock at dawn, loading the fly rod with false casts" loading="lazy" decoding="async"></a><a class="frame" href="/img/dusk-2560.webp" data-view data-cap="Trolling at sunset along a wooded shore, the rod in its holder and a black bear at the water&#x27;s edge"><img src="/img/dusk-960.webp" srcset="/img/dusk-960.webp 960w, /img/dusk-1600.webp 1600w" sizes="(max-width: 767px) calc(100vw - 42px), (max-width: 1151px) calc(29.17vw - 29px), (max-width: 1399px) 307px, 345px" width="1600" height="736" alt="Trolling at sunset along a wooded shore, the rod in its holder and a black bear at the water&#x27;s edge" loading="lazy" decoding="async"></a></div>
+      </li>
+      <li class="step">
+        <div class="txt"><h3>Come home</h3><p>Sell your catch at the dock, fill the storekeeper's order, smoke fish in the smokehouse, and hang a trophy on the cabin wall at its true length. Old Tom reads the water, and Rusty pays when you beat his fish.</p></div>
+        <div class="pics two"><a class="frame" href="/img/catch-2560.webp" data-view data-cap="A largemouth bass held up in the boat, its catch card offering Release, Keep or a mount for the cabin"><img src="/img/catch-960.webp" srcset="/img/catch-960.webp 960w, /img/catch-1600.webp 1600w" sizes="(max-width: 767px) calc(100vw - 42px), (max-width: 1151px) calc(20.83vw - 23px), (max-width: 1399px) 217px, 244px" width="1600" height="736" alt="A largemouth bass held up in the boat, its catch card offering Release, Keep or a mount for the cabin" loading="lazy" decoding="async"></a><a class="frame" href="/img/cabin-2560.webp" data-view data-cap="Inside the cabin at evening: mounted fish on the log walls, a stone fireplace, and Decorate"><img src="/img/cabin-960.webp" srcset="/img/cabin-960.webp 960w, /img/cabin-1600.webp 1600w" sizes="(max-width: 767px) calc(100vw - 42px), (max-width: 1151px) calc(20.83vw - 23px), (max-width: 1399px) 217px, 244px" width="1600" height="736" alt="Inside the cabin at evening: mounted fish on the log walls, a stone fireplace, and Decorate" loading="lazy" decoding="async"></a></div>
+      </li>
+    </ol>
   </div>
+</section>
+
+<section class="band" aria-labelledby="species">
+  <div class="wrap">
+    <div class="intro">
+      <p class="kicker">The fish</p>
+      <h2 id="species">Sixteen real freshwater species</h2>
+      <p class="lede">Every fish's weight and length is its own, drawn from the sizes that species reaches, up to its all-tackle record. Each keeps to its own waters, depths and hours.</p>
+    </div>
+    <dl class="tiers">
+      <div class="tier"><dt>Common <span>4 species</span></dt><dd>Arctic grayling, bluegill, golden orfe and crappie</dd></div>
+      <div class="tier"><dt>Uncommon <span>5 species</span></dt><dd>Perch, rainbow trout, largemouth bass, walleye and channel catfish</dd></div>
+      <div class="tier"><dt>Rare <span>3 species</span></dt><dd>Carp, northern pike and painted carp</dd></div>
+      <div class="tier"><dt>Trophy <span>4 species</span></dt><dd>Sturgeon, lake trout, king salmon and Arctic char</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="band tint" aria-labelledby="legends">
+  <div class="wrap">
+    <div class="intro">
+      <p class="kicker">Night, weather and legends</p>
+      <h2 id="legends">The lake changes, and so do the fish</h2>
+      <p class="lede">Six kinds of weather, an eight-day moon and the seasons all move the bite. Rain clouds the water for a day, so fish that hunt by sight slow down and fish that feed by scent pick up. The mountains glow gold at sunrise and rose at sunset.</p>
+    </div>
+    <div class="trio">
+      <figure><a class="frame" href="/img/night-2560.webp" data-view data-cap="Fishing from the clinker rowboat under the northern lights, the lantern lit"><img src="/img/night-960.webp" srcset="/img/night-960.webp 960w, /img/night-1600.webp 1600w" sizes="(max-width: 767px) calc(100vw - 42px), (max-width: 1151px) calc(33.33vw - 26px), (max-width: 1399px) 358px, 401px" width="1600" height="736" alt="Fishing from the clinker rowboat under the northern lights, the lantern lit" loading="lazy" decoding="async"></a><figcaption>After dark, a lantern lights the boat, the float's tip glows, and moths gather at every light.</figcaption></figure>
+      <figure><a class="frame" href="/img/rain-2560.webp" data-view data-cap="A fish on in the rain, rings on the water and the tip saying hold to reel"><img src="/img/rain-960.webp" srcset="/img/rain-960.webp 960w, /img/rain-1600.webp 1600w" sizes="(max-width: 767px) calc(100vw - 42px), (max-width: 1151px) calc(33.33vw - 26px), (max-width: 1399px) 358px, 401px" width="1600" height="736" alt="A fish on in the rain, rings on the water and the tip saying hold to reel" loading="lazy" decoding="async"></a><figcaption>Each species has its own weather. A storm slows every bite.</figcaption></figure>
+      <figure><a class="frame" href="/img/legend-2560.webp" data-view data-cap="Old Scarback, the legend of the lake, a 49.6-pound northern pike, on his gold card"><img src="/img/legend-960.webp" srcset="/img/legend-960.webp 960w, /img/legend-1600.webp 1600w" sizes="(max-width: 767px) calc(100vw - 42px), (max-width: 1151px) calc(33.33vw - 26px), (max-width: 1399px) 358px, 401px" width="1600" height="736" alt="Old Scarback, the legend of the lake, a 49.6-pound northern pike, on his gold card" loading="lazy" decoding="async"></a><figcaption>Sixteen legends, one of each species. Each takes one bait or lure, in one water, at one time.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="more">
+  <div class="wrap">
+    <div class="intro">
+      <p class="kicker">Around the lake</p>
+      <h2 id="more">More than the fishing</h2>
+    </div>
+    <ul class="cards four">
+      <li class="card"><h3>The journal</h3><p>A page for every species: where and when you caught it, what it took, its colorations, and your records. Seven badges a species and fifty achievements.</p></li>
+      <li class="card"><h3>The cabin</h3><p>Mount your catches on the walls, arrange the room, keep a fish in the live tank, and sleep through to morning.</p></li>
+      <li class="card"><h3>Wildlife</h3><p>Elk and a black bear come down to the water. Wolves, a fox, hares, ducks, geese, an osprey, a loon and a heron share the lake.</p></li>
+      <li class="card"><h3>Leaderboards, if you want them</h3><p>Sixteen boards and a Fish of the Week with weekly prizes, each spelled out on This Week. Nothing is sent until you tap <strong>Join</strong>, a catch goes only when you enter it, and you can leave at any time.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band tint" aria-labelledby="fair">
+  <div class="wrap">
+    <div class="intro">
+      <p class="kicker">Fair to play</p>
+      <h2 id="fair">What it doesn't have</h2>
+    </div>
+    <ul class="checks">
+      <li>No ads, and no energy timers or waits.</li>
+      <li>No account. Your progress is saved on your device.</li>
+      <li>Plays offline. The leaderboards, purchases and support codes need a connection.</li>
+      <li>Coins and three gear packs are optional. All 29 finishes for your boat, rods and gear are earned in play, never sold.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="postcards">
+  <div class="wrap">
+    <div class="strip-head">
+      <h2 id="postcards">Postcards from the lake</h2>
+      <div class="arrows" hidden><button type="button" data-dir="-1" aria-label="Previous postcards">‹</button><button type="button" data-dir="1" aria-label="Next postcards">›</button></div>
+    </div>
+    <ul class="strip" data-strip tabindex="0" aria-label="Postcards from the lake">
+  <li><figure><a class="frame" href="/img/mountain-water-2560.webp" data-view data-cap="Fishing a worm from the clinker rowboat in Home Bay at evening, under snowy peaks"><img src="/img/mountain-water-960.webp" srcset="/img/mountain-water-960.webp 960w, /img/mountain-water-1600.webp 1600w" sizes="(max-width: 559px) calc(84vw - 36px), 478px" width="1600" height="736" alt="Fishing a worm from the clinker rowboat in Home Bay at evening, under snowy peaks" loading="lazy" decoding="async"></a><figcaption>Fishing a worm from the clinker rowboat in Home Bay at evening, under snowy peaks</figcaption></figure></li>
+  <li><figure><a class="frame" href="/img/leap-2560.webp" data-view data-cap="A hooked fish jumps; the tip says let go, and the gauge shows the line&#x27;s tension"><img src="/img/leap-960.webp" srcset="/img/leap-960.webp 960w, /img/leap-1600.webp 1600w" sizes="(max-width: 559px) calc(84vw - 36px), 478px" width="1600" height="736" alt="A hooked fish jumps; the tip says let go, and the gauge shows the line&#x27;s tension" loading="lazy" decoding="async"></a><figcaption>A hooked fish jumps; the tip says let go, and the gauge shows the line&#x27;s tension</figcaption></figure></li>
+  <li><figure><a class="frame" href="/img/homebay-2560.webp" data-view data-cap="Early morning in Home Bay: the cabin, the dock and the shop stall from the boat"><img src="/img/homebay-960.webp" srcset="/img/homebay-960.webp 960w, /img/homebay-1600.webp 1600w" sizes="(max-width: 559px) calc(84vw - 36px), 478px" width="1600" height="736" alt="Early morning in Home Bay: the cabin, the dock and the shop stall from the boat" loading="lazy" decoding="async"></a><figcaption>Early morning in Home Bay: the cabin, the dock and the shop stall from the boat</figcaption></figure></li>
+  <li><figure><a class="frame" href="/img/catch-2560.webp" data-view data-cap="A largemouth bass held up in the boat, its catch card offering Release, Keep or a mount for the cabin"><img src="/img/catch-960.webp" srcset="/img/catch-960.webp 960w, /img/catch-1600.webp 1600w" sizes="(max-width: 559px) calc(84vw - 36px), 478px" width="1600" height="736" alt="A largemouth bass held up in the boat, its catch card offering Release, Keep or a mount for the cabin" loading="lazy" decoding="async"></a><figcaption>A largemouth bass held up in the boat, its catch card offering Release, Keep or a mount for the cabin</figcaption></figure></li>
+  <li><figure><a class="frame" href="/img/night-2560.webp" data-view data-cap="Fishing from the clinker rowboat under the northern lights, the lantern lit"><img src="/img/night-960.webp" srcset="/img/night-960.webp 960w, /img/night-1600.webp 1600w" sizes="(max-width: 559px) calc(84vw - 36px), 478px" width="1600" height="736" alt="Fishing from the clinker rowboat under the northern lights, the lantern lit" loading="lazy" decoding="async"></a><figcaption>Fishing from the clinker rowboat under the northern lights, the lantern lit</figcaption></figure></li>
+  <li><figure><a class="frame" href="/img/fly-2560.webp" data-view data-cap="Waded out beside the dock at dawn, loading the fly rod with false casts"><img src="/img/fly-960.webp" srcset="/img/fly-960.webp 960w, /img/fly-1600.webp 1600w" sizes="(max-width: 559px) calc(84vw - 36px), 478px" width="1600" height="736" alt="Waded out beside the dock at dawn, loading the fly rod with false casts" loading="lazy" decoding="async"></a><figcaption>Waded out beside the dock at dawn, loading the fly rod with false casts</figcaption></figure></li>
+  <li><figure><a class="frame" href="/img/island-2560.webp" data-view data-cap="Pine Island from the water, its dock, beach and pine woods"><img src="/img/island-960.webp" srcset="/img/island-960.webp 960w, /img/island-1600.webp 1600w" sizes="(max-width: 559px) calc(84vw - 36px), 478px" width="1600" height="736" alt="Pine Island from the water, its dock, beach and pine woods" loading="lazy" decoding="async"></a><figcaption>Pine Island from the water, its dock, beach and pine woods</figcaption></figure></li>
+  <li><figure><a class="frame" href="/img/legend-2560.webp" data-view data-cap="Old Scarback, the legend of the lake, a 49.6-pound northern pike, on his gold card"><img src="/img/legend-960.webp" srcset="/img/legend-960.webp 960w, /img/legend-1600.webp 1600w" sizes="(max-width: 559px) calc(84vw - 36px), 478px" width="1600" height="736" alt="Old Scarback, the legend of the lake, a 49.6-pound northern pike, on his gold card" loading="lazy" decoding="async"></a><figcaption>Old Scarback, the legend of the lake, a 49.6-pound northern pike, on his gold card</figcaption></figure></li>
+  <li><figure><a class="frame" href="/img/dusk-2560.webp" data-view data-cap="Trolling at sunset along a wooded shore, the rod in its holder and a black bear at the water&#x27;s edge"><img src="/img/dusk-960.webp" srcset="/img/dusk-960.webp 960w, /img/dusk-1600.webp 1600w" sizes="(max-width: 559px) calc(84vw - 36px), 478px" width="1600" height="736" alt="Trolling at sunset along a wooded shore, the rod in its holder and a black bear at the water&#x27;s edge" loading="lazy" decoding="async"></a><figcaption>Trolling at sunset along a wooded shore, the rod in its holder and a black bear at the water&#x27;s edge</figcaption></figure></li>
+  <li><figure><a class="frame" href="/img/rain-2560.webp" data-view data-cap="A fish on in the rain, rings on the water and the tip saying hold to reel"><img src="/img/rain-960.webp" srcset="/img/rain-960.webp 960w, /img/rain-1600.webp 1600w" sizes="(max-width: 559px) calc(84vw - 36px), 478px" width="1600" height="736" alt="A fish on in the rain, rings on the water and the tip saying hold to reel" loading="lazy" decoding="async"></a><figcaption>A fish on in the rain, rings on the water and the tip saying hold to reel</figcaption></figure></li>
+  <li><figure><a class="frame" href="/img/cabin-2560.webp" data-view data-cap="Inside the cabin at evening: mounted fish on the log walls, a stone fireplace, and Decorate"><img src="/img/cabin-960.webp" srcset="/img/cabin-960.webp 960w, /img/cabin-1600.webp 1600w" sizes="(max-width: 559px) calc(84vw - 36px), 478px" width="1600" height="736" alt="Inside the cabin at evening: mounted fish on the log walls, a stone fireplace, and Decorate" loading="lazy" decoding="async"></a><figcaption>Inside the cabin at evening: mounted fish on the log walls, a stone fireplace, and Decorate</figcaption></figure></li>
+  <li><figure><a class="frame" href="/img/boats-2560.webp" data-view data-cap="The Tournament Bass Boat at 32 miles an hour across open water"><img src="/img/boats-960.webp" srcset="/img/boats-960.webp 960w, /img/boats-1600.webp 1600w" sizes="(max-width: 559px) calc(84vw - 36px), 478px" width="1600" height="736" alt="The Tournament Bass Boat at 32 miles an hour across open water" loading="lazy" decoding="async"></a><figcaption>The Tournament Bass Boat at 32 miles an hour across open water</figcaption></figure></li>
+    </ul>
+    <p><a href="/gallery.html">See every picture in the gallery</a></p>
+  </div>
+</section>
+
+<section class="band tint closing" aria-labelledby="close">
+  <div class="wrap">
+    <h2 id="close">Your boat is at the dock</h2>
+    <p class="lede">Chillwater Lake Fishing is a single-player game for iPhone, iPad and Android, with optional leaderboards.</p>
+    <p class="platforms close">For iPhone, iPad and Android</p>
+    <p class="langs">In <span lang="en">English</span>, <span lang="es">Español</span>, <span lang="fr">Français</span>, <span lang="ar" dir="rtl">العربية</span>, <span lang="hi">हिन्दी</span> and <span lang="zh-Hans">简体中文</span>.</p>
+  </div>
+</section>
 </main>
-<footer>© 2026 Chillwater Lake Fishing · <a href="support.html">Support</a> · <a href="privacy.html">Privacy policy</a></footer>
+<footer><div class="foot">
+  <nav aria-label="Footer"><a href="/whats-new.html">What's new</a><a href="/gallery.html">Gallery</a><a href="/help.html">Help</a><a href="/support.html">Support</a><a href="/privacy.html">Privacy</a><a href="/refunds.html">Refunds</a><a href="/terms.html">Terms</a></nav>
+  <p class="c">© 2026 Chillwater Lake Fishing · <a href="mailto:support@chillwaterfishing.com">support@chillwaterfishing.com</a></p>
+  
+</div></footer>
 </body>
 </html>
